@@ -4,7 +4,7 @@
          site.css, and everything below overrides the body typography and lays out
          this page only. Shares the about page's tokens, horizon gradient hero and
          dark close — keep the three in step.
-         The nine teams are plates in a three-by-three grid, divided by hairlines
+         The fourteen teams are plates in a three-column grid, divided by hairlines
          rather than drawn as cards, the same construction as the about page's
          three chapters. The history chapters that used to open this page now
          live on /about, which tells that story properly; this page is the teams.
@@ -116,7 +116,7 @@
         margin:14px 0 12px; }
       .roles p{ font-size:.99rem; line-height:1.72; color:var(--ink-2); margin:0; }
 
-      /* who sits over the nine teams — a pointer to /about, not a second copy of it */
+      /* who sits over the fourteen teams — a pointer to /about, not a second copy of it */
       .over{ display:grid; grid-template-columns:minmax(0,.72fr) minmax(0,1.28fr); gap:56px;
         margin-top:52px; padding-top:34px; border-top:1px solid var(--ink); align-items:start; }
       .over h3{ font-family:'Instrument Serif',Georgia,serif; font-size:clamp(1.7rem,2.8vw,2.1rem);
